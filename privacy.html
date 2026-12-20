@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Cash Log: Quick Money Tracker</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --border: #334155;
+        --accent: #2dd4bf;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 22px;
+    }
+    h1 { font-size: 1.6rem; margin-top: 0; line-height: 1.25; }
+    h2 { font-size: 1.15rem; margin-top: 28px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; }
+    a { color: var(--accent); word-break: break-word; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.9rem; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; color: var(--muted); }
+    th { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> Cash Log: Quick Money Tracker (<code>com.agy.financeapp</code>)<br />
+      <strong>Developer:</strong> Yasi Labs<br />
+      <strong>Effective Date:</strong> December 20, 2026
+    </p>
+
+    <p>
+      Yasi Labs built <strong>Cash Log: Quick Money Tracker</strong> as a free, ad-supported personal finance tracking app. This Privacy Policy explains how information is handled when you use the app.
+    </p>
+
+    <h2>1. Financial Logs &amp; Local Storage</h2>
+    <p>
+      All financial transactions, categories, budgets, settings, and custom descriptions you enter are stored <strong>100% locally on your device</strong> using SQLite (<code>Room</code>) and Android <code>DataStore</code>.
+    </p>
+    <ul>
+      <li>Yasi Labs does <strong>not</strong> require user accounts, login credentials, or cloud sync.</li>
+      <li>Yasi Labs does <strong>not</strong> collect, transmit, store, or sell your personal financial records on any developer server.</li>
+      <li>Data leaves your device only if you explicitly export or share it using Android's system Share or Print sheet.</li>
+    </ul>
+
+    <h2>2. Optional Live Exchange Rate Conversion</h2>
+    <p>
+      Live currency exchange rate conversion is <strong>disabled by default</strong>. If you explicitly turn it on in the app's Settings, the app makes an HTTPS request to <code>open.er-api.com</code> solely to retrieve public currency exchange rates. No personal identifiers or financial log entries are sent in these requests.
+    </p>
+
+    <h2>3. Advertising &amp; Third-Party SDKs (Google AdMob)</h2>
+    <p>
+      To keep the app free, Cash Log displays banner ads served by the <strong>Google Mobile Ads (AdMob) SDK</strong> and manages regional privacy consent using the <strong>Google User Messaging Platform (UMP)</strong>.
+    </p>
+    <p>
+      When ads load, the Google Mobile Ads SDK may automatically collect and share the following categories of data over encrypted HTTPS/TLS connections:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Device or other IDs (Advertising ID)</td>
+          <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
+        </tr>
+        <tr>
+          <td>Approximate location (IP-based)</td>
+          <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
+        </tr>
+        <tr>
+          <td>App interactions (ad impressions &amp; clicks)</td>
+          <td>Advertising or marketing, Analytics, Fraud prevention &amp; security</td>
+        </tr>
+        <tr>
+          <td>Diagnostics &amp; crash logs</td>
+          <td>Analytics, App functionality</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      For details on how Google collects and processes data in apps, review the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+    </p>
+
+    <h2>4. Consent &amp; User Privacy Choices</h2>
+    <ul>
+      <li><strong>Regional Consent (EEA, UK, Switzerland &amp; applicable US states):</strong> Where legally required, the app presents a consent prompt powered by Google UMP so you can choose whether to consent, decline, or manage advertising preferences.</li>
+      <li><strong>Advertising ID Reset:</strong> You can reset or limit your device's Advertising ID anytime in Android Settings (<em>Settings &rarr; Privacy &rarr; Ads</em> or <em>Settings &rarr; Google &rarr; Ads</em>).</li>
+    </ul>
+
+    <h2>5. Data Security, Retention &amp; Deletion</h2>
+    <p>
+      Network requests made by Google AdMob, Google UMP, and the optional FX rate lookup are encrypted in transit using HTTPS/TLS.
+    </p>
+    <p>
+      Because Cash Log does not create user accounts or store personal records on developer servers, there is no separate server-side deletion request form. You can permanently delete your local records anytime by deleting entries inside the app, clearing the app's storage in Android Settings, or uninstalling the app.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Cash Log is not directed to children under the age of 13, and Yasi Labs does not knowingly collect personal information from children.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time (for example, when adding future features). Any updates will be posted on this page with an updated Effective Date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy or Cash Log: Quick Money Tracker, contact Yasi Labs at:
+      <br />
+      <strong>Email:</strong> <a href="mailto: yasigentrade@gmail.com">YOUR_PUBLIC_EMAIL@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
